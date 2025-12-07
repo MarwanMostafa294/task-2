@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1c1c1c, #4b0000);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container {
+    background-color: rgba(0,0,0,0.7);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 20px #ff0000;
+    width: 350px;
+}
+h1 {
+    color: #ff4b4b;
+}
+.value {
+    font-size: 18px;
+    margin: 10px 0;
+}
+.result {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 20px;
+}
